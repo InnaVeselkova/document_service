@@ -1,0 +1,11 @@
+[run]
+branch = True
+omit =
+  */migrations/*
+
+[report]
+show_missing = True
+
+[paths]
+source =
+  documents

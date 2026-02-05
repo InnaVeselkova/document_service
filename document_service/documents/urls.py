@@ -4,8 +4,8 @@ from .views import DocumentViewSet
 
 router = DefaultRouter()
 
-router.register(r'', DocumentViewSet, basename='document')
+router.register(r"", DocumentViewSet, basename="document")
 
 urlpatterns = [
-    path('', include(router.urls)),  # /api/documents/
+    path("", include(router.urls)),  # /api/documents/
 ]
